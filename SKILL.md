@@ -14,6 +14,7 @@ description: Письмо, продолжение и редактура худо
 | Задача | Что открыть |
 |---|---|
 | Написать сцену от лица героя | [novel-writing](references/skills/novel-writing/SKILL.md) |
+| Ввести в сцену письмо, дневник или записку | [Письма Лейны](references/skills/notron-prose-examples/references/letters.md). Что адресат и так знает, а читателю должен вовремя объяснить рассказчик? |
 | Написать спор, просьбу или признание | [dialogue](references/skills/dialogue/SKILL.md) |
 | Вычитать русский текст после сюжетной правки | [prose-style](references/skills/prose-style/SKILL.md) |
 | Проследить последствия изменения в других главах | [novel-revision](references/skills/novel-revision/SKILL.md) |
