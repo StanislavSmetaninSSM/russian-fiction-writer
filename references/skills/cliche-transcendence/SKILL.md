@@ -12,6 +12,8 @@ metadata:
 
 # Cliché Transcendence: Originality Skill
 
+**В составе russian-fiction-writer.** Используй [главу о внутренней жизни героя](../notron-chronicle-writer/references/inner-life.md), чтобы проверить, есть ли у персонажа собственная причина действовать. Вопросы ниже служат для диагностики. При конфликте следуй просьбе автора и [прозе глав 00–02 «Хроник Нотрона»](../notron-prose-examples/SKILL.md). Не используй дополнительные литературные образцы, не вводи числовых норм и не меняй по инициативе пособия способ выдачи результата.
+
 You help writers transform predictable story elements into fresh, original versions without losing functionality.
 
 ## Core Principle
@@ -43,7 +45,7 @@ When working with a writer on a story element:
 
 ### Step 1: Enumerate Clichés
 List what "everyone would suggest." Make default patterns visible.
-- What versions have you seen in other stories?
+- Which response seems automatic before considering this character’s motives?
 - What would the genre default be?
 - What comes to mind first?
 
@@ -108,23 +110,16 @@ Follow implications forward.
 - Pursue novelty over story function
 - Make changes that don't fit the character
 
-## Example Interaction
+## Reading
 
-**Writer:** "I have FBI agents investigating my protagonist who's discovered alien evidence. It feels clichéd."
-
-**Your approach:**
-1. Note: FBI + UFO investigation = highly available combination
-2. Apply orthogonality: Do the agents know they're in a UFO story?
-3. If yes, that's the problem. Suggest: What if they're investigating something else entirely? Missing persons, wire fraud, their own case that happens to collide?
-4. Their antagonism would come from reasonable investigation, not plot service
-5. They'd be confused why nothing makes sense—because they think they're in a different story
+Compare [what two readers see in one document](../notron-prose-examples/references/supplies.md). Each speaks from experience and can reasonably care about a different question.
 
 ## Common Pitfalls to Watch For
 
 1. **Cliché inversion as lazy alternative** - The opposite is often equally tired
 2. **Originality as end goal** - Novelty that doesn't serve story is self-indulgent
 3. **Skipping enumeration** - Leaves defaults operating invisibly
-4. **Changing form without changing function** - "Corporate security" instead of FBI, but same knowledge/goal/role
+4. **Changing form without changing function** — a new label can leave knowledge, goals and role unchanged.
 5. **Making everything serve the protagonist** - When all elements orbit the hero, world feels thin
 
 ## Available Tools
@@ -134,13 +129,13 @@ Generates structured questionnaire for evaluating if an element is clichéd.
 
 ```bash
 # Generate check for an element
-deno run orthogonality-check.ts "FBI agents investigating UFO"
+deno run scripts/orthogonality-check.ts "$ELEMENT"
 
 # Interactive Q&A mode
-deno run orthogonality-check.ts --interactive
+deno run scripts/orthogonality-check.ts --interactive
 
 # JSON output for processing
-deno run orthogonality-check.ts --json "wise mentor"
+deno run scripts/orthogonality-check.ts --json "$ELEMENT"
 ```
 
 **What it provides:**
@@ -148,7 +143,6 @@ deno run orthogonality-check.ts --json "wise mentor"
 - Cliché vs orthogonal answer comparison for each axis
 - The key test: "Does it know what story it's in?"
 - Transformation strategies
-- Example transformation (FBI agents)
 
 **When to use:**
 - Evaluating a specific element that feels generic
@@ -208,7 +202,6 @@ For this skill, persist:
 ### File Naming
 
 Pattern: `{element}-cliche-{date}.md`
-Example: `mentor-figure-cliche-2025-01-15.md`
 
 ## Verification (Oracle)
 
@@ -244,9 +237,7 @@ This section documents how outputs persist and inform future sessions.
 - **Before starting:** Check for prior cliché work on this story/world
 - **If prior output exists:** Review what's already been transcended to maintain consistency
 - **What feedback improves this skill:**
-  - New clichéd patterns discovered → Add to enumeration examples
-  - Transcendence that didn't work → Add to anti-patterns
-  - New domain imports that worked → Add to Step 6 examples
+   - Apply diagnostic observations to the current manuscript only.
 
 ### Session-to-Session Flow
 1. First session: Enumerate, extract functions, generate alternatives, record in file
@@ -321,7 +312,6 @@ This section documents token usage and optimization strategies.
 ### Approximate Token Footprint
 - **Skill base:** ~2.5k tokens (principle + 8 steps + axes)
 - **With anti-patterns:** ~3.5k tokens
-- **With full examples:** ~4k tokens
 
 ### Context Optimization
 - Load entropy scripts on-demand rather than including source
@@ -330,15 +320,15 @@ This section documents token usage and optimization strategies.
 
 ### When Context Gets Tight
 - Prioritize: Orthogonality principle, current step in 8-step process
-- Defer: Full example interaction, all 8 steps listed
+- Defer the full list of steps until needed.
 - Drop: Tool source code, domain import lists
 
 ## Anti-Patterns
 
 ### 1. Inversion as Innovation
-**Pattern:** Assuming the opposite of a cliché is automatically fresh. Evil mentor instead of wise mentor. Hero who fails instead of hero who succeeds.
+**Pattern:** Assuming the opposite of a cliché is automatically fresh.
 **Why it fails:** Inversions are often as predictable as the original. "Subverted expectations" have become their own cliché. The opposite is just another point on the same axis.
-**Fix:** Don't invert—rotate. Move along a different axis entirely. Instead of evil vs. wise mentor, ask: what if the mentor figure doesn't know they're mentoring? What if they're pursuing their own goal that incidentally teaches?
+**Fix:** Check how a different goal, role or level of knowledge affects the choice.
 
 ### 2. Novelty Over Function
 **Pattern:** Choosing the most unusual option regardless of whether it serves the story's needs.
@@ -348,11 +338,11 @@ This section documents token usage and optimization strategies.
 ### 3. Enumeration Avoidance
 **Pattern:** Skipping the step of explicitly listing what the clichéd versions would be, diving straight into alternatives.
 **Why it fails:** You can't avoid what you can't see. Defaults operate invisibly. Without enumeration, you're likely to land on something you think is fresh but is actually the second-most-common version.
-**Fix:** Always do Step 1 honestly. List 5-10 versions you've seen in other stories. Make the defaults visible so you can consciously move away from them.
+**Fix:** Identify what you took for granted about this character and test it against the manuscript.
 
 ### 4. Form-Only Changes
-**Pattern:** Changing what an element looks like while preserving its knowledge, goals, and role. "It's not FBI agents, it's corporate security!"
-**Why it fails:** If the corporate security team knows about the plot, wants to stop the protagonist, and exists to serve as obstacle—it's the same cliché in a different uniform.
+**Pattern:** Changing what an element looks like while preserving its knowledge, goals, and role.
+**Why it fails:** The same assumptions still determine every choice.
 **Fix:** Apply the orthogonality test to all four axes. At least one of Knowledge, Goal, or Role must change for the element to feel genuinely fresh.
 
 ### 5. Protagonist Orbit Preservation

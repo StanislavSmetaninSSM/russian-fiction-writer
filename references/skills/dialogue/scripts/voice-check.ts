@@ -8,7 +8,7 @@
  *
  * Usage:
  *   deno run --allow-read voice-check.ts dialogue.txt
- *   deno run --allow-read voice-check.ts --text "\"Hello,\" said Alice. \"Hi,\" said Bob."
+ *   deno run --allow-read voice-check.ts --text "$TEXT"
  */
 
 interface SpeakerStats {
@@ -391,7 +391,7 @@ async function main(): Promise<void> {
 
 Usage:
   deno run --allow-read voice-check.ts <file>
-  deno run --allow-read voice-check.ts --text "dialogue here"
+  deno run --allow-read voice-check.ts --text "$TEXT"
 
 Options:
   --text "..."  Provide dialogue inline

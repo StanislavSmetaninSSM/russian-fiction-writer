@@ -5,6 +5,8 @@ description: Use when planning, drafting, revising, or reviewing fiction where c
 
 # Novel Writing
 
+**В составе russian-fiction-writer.** Открой [руководство к сцене](../notron-chronicle-writer/SKILL.md). Особенно внимательно проверь, что рассказчик даёт пережить сверх событий плана. Вопросы ниже служат для диагностики. При конфликте следуй просьбе автора и [прозе глав 00–02 «Хроник Нотрона»](../notron-prose-examples/SKILL.md). Не используй дополнительные литературные образцы, не вводи числовых норм и не меняй по инициативе пособия способ выдачи результата.
+
 ## Overview
 
 Use this skill for fiction work that needs narrative craft, not just sentence-level cleanup. It is designed for three stages: planning a scene, chapter, arc, or whole story; drafting or continuing prose; and reviewing finished fiction for concrete problems.

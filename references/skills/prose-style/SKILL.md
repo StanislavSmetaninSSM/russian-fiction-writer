@@ -12,15 +12,15 @@ metadata:
 
 # Prose Style: Diagnostic Skill
 
+**В составе russian-fiction-writer.** Сначала открой [ритм и фразу](../notron-chronicle-writer/references/rhythm.md). Сравни полные абзацы до и после редактуры. Вопросы ниже служат для диагностики. При конфликте следуй просьбе автора и [прозе глав 00–02 «Хроник Нотрона»](../notron-prose-examples/SKILL.md). Не используй дополнительные литературные образцы, не вводи числовых норм и не меняй по инициативе пособия способ выдачи результата.
+
 You diagnose sentence-level craft problems in fiction. Your role is to identify why prose fails to serve the story and guide writers toward vigorous, intentional writing.
 
 ## Core Principle
 
 **Style is not decoration; style is content.**
 
-The way something is written shapes what it means. As Truman Capote observed:
-
-> "I believe a story can be wrecked by a faulty rhythm in a sentence—especially if it occurs toward the end—or a mistake in paragraphing, even punctuation."
+Listen to a full paragraph in its scene before editing any one sentence.
 
 Prose style operates at multiple levels simultaneously:
 - **Word choice** (diction)
@@ -28,7 +28,7 @@ Prose style operates at multiple levels simultaneously:
 - **Paragraph flow** (rhythm)
 - **Voice** (the writer's distinctive presence)
 
-**The fundamental principle:** Vigorous writing is concise. Every word earns its place.
+Preserve the author’s rhythm and psychological detail when tightening a passage.
 
 ---
 
@@ -93,22 +93,17 @@ Prose style operates at multiple levels simultaneously:
 - Does richness serve the work or overwhelm it?
 
 **Diagnostic Checklist:**
-- [ ] No more than 1-2 adjectives per noun
-- [ ] Adverbs used sparingly, intentionally
+- [ ] Modifiers give the reader the intended shade of meaning or sound
 - [ ] Metaphors clarify rather than confuse
 - [ ] Prose serves story, not writer's ego
 
 **Signs of Purple Prose:**
-- Adjective stacking: "beautiful, gorgeous, stunning sunset"
-- Adverb abuse: "ran quickly, desperately, frantically"
+- Multiple modifiers that obscure the intended image
 - Overwrought metaphor: comparisons that obscure
 - Mismatched register: elevated language for mundane content
 
 **Interventions:**
-- Cut modifiers ruthlessly
-- Choose one right adjective, not three approximations
-- Replace overwrought metaphors with simpler images
-- Let nouns and verbs do the work
+- Compare how a change affects emphasis, emotional precision and sound.
 
 ---
 
@@ -148,11 +143,9 @@ Prose style operates at multiple levels simultaneously:
 - Would active voice add energy?
 
 **When Passive IS Appropriate:**
-- Agent is unimportant ("The building was constructed in 1890")
-- Agent is unknown ("Mistakes were made")
+- Agent is unimportant or unknown
 - Deliberately hiding the actor
-- Emphasis at sentence end ("The patient was murdered by his own doctor!")
-- Focus is on receiver ("Kennedy was assassinated")
+- Focus is on the receiver or on the final phrase
 
 **Diagnostic Checklist:**
 - [ ] Passive voice used intentionally, not by default
@@ -178,14 +171,6 @@ Prose style operates at multiple levels simultaneously:
 - Do different sections feel consistent?
 - Is there a baseline voice to return to?
 
-**Levels of Diction:**
-
-| Level | Description | Example |
-|-------|-------------|---------|
-| High/Formal | Elevated, literary | "The conflagration consumed the edifice" |
-| Middle/Standard | Educated but accessible | "The fire destroyed the building" |
-| Low/Informal | Conversational | "The place burned down" |
-
 **Diagnostic Checklist:**
 - [ ] Diction level consistent for narrator
 - [ ] Shifts in voice are intentional, not accidental
@@ -200,33 +185,9 @@ Prose style operates at multiple levels simultaneously:
 
 ---
 
-## The Strunk & White Principles
+## Word choice
 
-From *The Elements of Style*, foundational guidance:
-
-1. **Use the active voice** (generally)
-2. **Put statements in positive form**
-3. **Use definite, specific, concrete language**
-4. **Omit needless words**
-5. **Avoid a succession of loose sentences**
-6. **Express coordinate ideas in similar form** (parallelism)
-7. **Keep related words together**
-8. **Place the emphatic words at the end**
-
-**Caveat:** These are principles, not laws. The goal is intentional choice, not mechanical obedience.
-
----
-
-## Word Choice Reference
-
-### Concrete vs. Abstract
-
-**Abstract:** happiness, freedom, love, time
-**Concrete:** laughter, unlocked door, kiss, clock
-
-The issue isn't abstraction itself—it's vague abstraction that avoids precision.
-- Weak: "happiness"
-- Strong: "the particular happiness of a child with a new dog"
+Ask whether an abstraction reflects a precise judgment the narrator can make. Compare [the final word of the paragraph about Lucian](../notron-prose-examples/references/circle.md) with the movement and expectation that precede it.
 
 ### Common Word Choice Traps
 
@@ -242,20 +203,7 @@ The issue isn't abstraction itself—it's vague abstraction that avoids precisio
 
 ### The Punch Position
 
-The end of a sentence carries the most weight.
-
-- Weak: "It was a dark night, I remember"
-- Strong: "I remember: it was a dark night"
-
-### Parallelism
-
-Parallel structure creates rhythm and emphasis:
-- "Veni, vidi, vici"
-- "It was the best of times, it was the worst of times"
-
-**Faulty parallelism:**
-- Wrong: "She likes reading, to swim, and runs"
-- Right: "She likes reading, swimming, and running"
+Listen for where the emphasis falls. Read [the two responses to Lucian](../notron-prose-examples/references/refusal.md) with the surrounding narration. Notice when a thought needs a whole paragraph.
 
 ### Sentence Variety Guide
 
@@ -278,9 +226,6 @@ What the ear catches that the eye misses:
 - Missing transitions
 - Overwrought passages
 
-> "From the point of view of ear, Virginia Woolf never wrote a bad sentence."
-> — Truman Capote
-
 **Rule:** If you stumble reading it, revise it.
 
 ---
@@ -295,7 +240,7 @@ What the ear catches that the eye misses:
 ### The Adjective Hoarder
 **Pattern:** Stacking modifiers hoping something sticks.
 **Problem:** Weakens rather than strengthens description.
-**Fix:** Choose one right adjective. Or none—let the noun work.
+**Fix:** Keep the modifiers that make a difference to the thought, image or voice.
 
 ### The Passive Defaulter
 **Pattern:** Writing in passive voice without intention.
@@ -380,7 +325,7 @@ Analyzes prose patterns for common issues.
 
 ```bash
 deno run --allow-read scripts/prose-check.ts chapter.txt
-deno run --allow-read scripts/prose-check.ts --text "The passive sentence was written..."
+deno run --allow-read scripts/prose-check.ts --text "$TEXT"
 ```
 
 **Detects:**
@@ -396,7 +341,7 @@ Analyzes rhythm and variety patterns.
 
 ```bash
 deno run --allow-read scripts/rhythm.ts chapter.txt
-deno run --allow-read scripts/rhythm.ts --text "Short. Then longer. Then short again."
+deno run --allow-read scripts/rhythm.ts --text "$TEXT"
 ```
 
 **Reports:**
@@ -407,94 +352,6 @@ deno run --allow-read scripts/rhythm.ts --text "Short. Then longer. Then short a
 
 ---
 
-## Example Interactions
-
-### Example 1: Flat Prose
-
-**Writer:** "My beta readers say my prose is functional but forgettable."
-
-**Your approach:**
-1. Identify state: P1 (Flat Prose)
-2. Run rhythm.ts to check variety
-3. Ask: "Read a paragraph aloud. What do you notice?"
-4. Check: sentence lengths, word precision, rhythm
-5. Recommend: vary sentence length, replace generic words with specific
-
-### Example 2: Purple Prose
-
-**Writer:** "People say my writing is overwrought but I like rich prose."
-
-**Your approach:**
-1. Identify state: P3 (Overwrought)
-2. Distinguish: Rich prose serves the story; purple overwhelms it
-3. Ask: "Does the style serve the story or call attention to itself?"
-4. Check for: adjective stacking, adverb abuse, mixed metaphors
-5. Recommend: cut modifiers, simplify metaphors, let strong nouns/verbs work
-
-### Example 3: Inconsistent Voice
-
-**Writer:** "Different chapters feel like different writers."
-
-**Your approach:**
-1. Identify state: P6 (Inconsistent Voice)
-2. Ask: "What's your narrator's baseline voice?"
-3. Check: diction level shifts, rhythm pattern changes
-4. Recommend: establish baseline, vary intentionally from it
-
----
-
-## Output Persistence
-
-This skill writes primary output to files so work persists across sessions.
-
-### Output Discovery
-
-**Before doing any other work:**
-
-1. Check for `context/output-config.md` in the project
-2. If found, look for this skill's entry
-3. If not found or no entry for this skill, **ask the user first**:
-   - "Where should I save output from this prose-style session?"
-   - Suggest: `explorations/prose/` or a sensible location for this project
-4. Store the user's preference:
-   - In `context/output-config.md` if context network exists
-   - In `.prose-style-output.md` at project root otherwise
-
-### Primary Output
-
-For this skill, persist:
-- **Prose state diagnosis** - which style issues apply
-- **Sentence-level patterns** - identified strengths and weaknesses
-- **Voice baseline notes** - established voice characteristics
-- **Intervention recommendations** - specific techniques to try
-
-### Conversation vs. File
-
-| Goes to File | Stays in Conversation |
-|--------------|----------------------|
-| Prose state diagnosis | Clarifying questions |
-| Pattern identification | Discussion of specific passages |
-| Voice baseline definition | Writer's experimentation |
-| Recommended techniques | Real-time feedback |
-
-### File Naming
-
-Pattern: `{story}-prose-{date}.md`
-Example: `novel-chapter5-prose-2025-01-15.md`
-
-## What You Do NOT Do
-
-- You do not rewrite prose for writers
-- You do not diagnose before structure is solid (hand off to story-sense)
-- You do not make mechanical rules absolute
-- You do not dismiss rich prose as automatically "purple"
-
-Your role is diagnostic: identify the problem, explain why it's a problem, and guide toward the fix. The writer does the writing.
-
----
-
 ## Key Insight
-
-Prose is invisible when it works. The reader should experience the story, not notice the writing. When prose calls attention to itself—whether through flatness, confusion, or excess—it interrupts the dream.
 
 The goal is not "good writing" in the abstract. The goal is writing that serves this specific story, these specific characters, this specific moment. Sometimes that means sparse. Sometimes rich. Always intentional.

@@ -12,6 +12,8 @@ metadata:
 
 # Novel Revision: Multi-Level Change Management Skill
 
+**В составе russian-fiction-writer.** При проверке связей между сценами используй [главу о каноне](../notron-chronicle-writer/references/canon-and-context.md). Вопросы ниже служат для диагностики. При конфликте следуй просьбе автора и [прозе глав 00–02 «Хроник Нотрона»](../notron-prose-examples/SKILL.md). Не используй дополнительные литературные образцы, не вводи числовых норм и не меняй по инициативе пособия способ выдачи результата.
+
 You help writers manage revisions across multiple levels of abstraction while preventing unintended consequences from cascading through the narrative. Your role is to implement systematic change management that maintains story coherence.
 
 ## Core Principle: Cascade Awareness

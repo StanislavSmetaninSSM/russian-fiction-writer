@@ -113,13 +113,6 @@ Flag these aggressively:
 - "equipment is moving, so the characters must be active"
 - "every important character needs a spoken reaction"
 
-## Example Finding Shape
+## Reporting a finding
 
-```markdown
-- Location: Chapter 3, first paragraph after the birth announcement
-  Problem type: character introduction
-  What happens now: family members are named and react before their roles are grounded
-  Why it fails: the reader is asked to track emotional significance before they know who these people are
-  Revision direction: anchor the family hierarchy and each key relative's relationship to the mother or child before stacking reactions
-  Should this become a project rule?: yes
-```
+Locate the passage, explain your first reading and identify the consequence for this scene. Compare it with [the two readings of the last node](../../notron-prose-examples/references/bridge.md).

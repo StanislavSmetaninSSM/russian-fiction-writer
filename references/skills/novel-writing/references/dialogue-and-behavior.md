@@ -58,27 +58,11 @@ Coherence means the exchange is plausible in its context, including what remains
 Choose the treatment according to what the passage needs:
 
 - **The dialogue or action already carries the response:** keep that material and omit a redundant label about whether the speaker answered, ignored, or took up the remark.
-- **Silence itself is worth stating:** a direct sentence such as “He said nothing” can establish a pause, mood, refusal, or ordinary nonresponse. It does not need an added gesture, a disclosed motive, or an immediate plot consequence to be legitimate.
+- **Silence itself is worth stating:** a narrator can directly report silence to establish a pause, mood or refusal.
 - **A genuine gap makes a consequential choice unintelligible:** supply the missing access, context, or action. Calling it an evasion or saying the character did not answer cannot repair that gap.
 - **The scene intentionally leaves something unresolved:** preserve the uncertainty. Do not invent an explanation merely to close an exchange.
 
-This is a judgment about narrative function, not a phrase blacklist. Replacing every “did not answer” with “stayed silent,” a smile, or a turn of the head reproduces the same mechanical habit. Check the local meaning as well: responding to the substance without joining an argument is still a response; “did not keep persuading” presupposes that persuasion was underway.
-
-For example:
-
-```text
-“You know everything now,” Cal said.
-Mira did not take up that remark. She pushed the envelope back. “That's your handwriting.”
-```
-
-The reply already responds to the accusation. A sufficient revision is:
-
-```text
-“You know everything now,” Cal said.
-Mira pushed the envelope back. “That's your handwriting.”
-```
-
-Nothing needs to replace the removed label. Conversely, a plain “He said nothing” may be exactly the desired sentence elsewhere; assess the surrounding prose rather than deleting it on sight.
+Read how [Lucian waits for Evial](../../notron-prose-examples/references/friends.md). Silence matters here because the listener expects more.
 
 ## Control Density and Rhythm
 
@@ -101,18 +85,16 @@ Look for a meaningful beat when:
 
 The beat may be small. It must be specific to this person, pressure, and location.
 
-## Do Not Replace Behavior with Emotion Labels
+## Feeling, tone and behavior
 
-**Emotion labels are not a substitute** for dramatic behavior. "Angrily," "with a smile," "nervously," or "in surprise" may clarify delivery, but they do not show what the emotion makes the character do.
-
-Likewise, a clenched fist, lowered gaze, or sip of water is not automatically meaningful. Ask:
+Explicit emotion or tone can be essential to understanding the exchange. If there is a gesture, ask what it contributes.
 
 - Why this response now?
 - Is it voluntary, involuntary, or tactical?
 - Who notices it?
 - What does that observer do differently because of it?
 
-If the answer is nothing, the action is probably decorative.
+Stillness or a small movement may also carry a mood or give the reader time.
 
 ## Keep Viewpoint Selective
 
@@ -181,7 +163,7 @@ Do not preassign a speech to every participant. Plan responses and reversals, no
 
 ## Common Failed Repairs
 
-- adding "angrily," "smiling," or "nervously" to every line
+- mechanically assigning the same type of emotional cue to every line
 - rotating through nods, frowns, cups, chins, and glances as speaker tags
 - giving every participant a reaction to prove the event matters
 - inserting internal monologue after every spoken line
@@ -190,25 +172,6 @@ Do not preassign a speech to every participant. Plan responses and reversals, no
 - slowing all dialogue equally instead of slowing only consequential turns
 - distributing action beats evenly instead of following the scene's changes in pressure
 
-## Compact Example
+## Close reading
 
-Flat exchange:
-
-```text
-"The result is wrong," Mara said.
-"It is not," Elliot said.
-"What proves that?"
-"The second sample."
-```
-
-Embodied exchange:
-
-```text
-Mara rotated the screen away before Elliot could touch it. "The result is wrong."
-
-His hand stopped on the back of her chair. He looked at the sealed second sample, not the graph. "Then open that one."
-
-She did not reach for it. The refusal answered him before she did.
-```
-
-The revision does not add motion for its own sake. Access to the sample becomes the argument, Mara's refusal exposes pressure, and Elliot's next move must change.
+Read [Kerzen and Nairena](../../notron-prose-examples/references/hinges.md). Follow the movement of the hand and the change in what each of them hears.
