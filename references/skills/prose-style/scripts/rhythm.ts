@@ -11,7 +11,7 @@
  *
  * Usage:
  *   deno run --allow-read rhythm.ts <file>
- *   deno run --allow-read rhythm.ts --text "Short. Then longer. Short again."
+ *   deno run --allow-read rhythm.ts --text "$TEXT"
  */
 
 interface RhythmAnalysis {
@@ -371,7 +371,7 @@ async function main() {
     console.log(`
 Usage:
   deno run --allow-read rhythm.ts <file>
-  deno run --allow-read rhythm.ts --text "Short. Then longer. Short again."
+  deno run --allow-read rhythm.ts --text "$TEXT"
 
 Analyzes prose rhythm for:
   - Sentence length distribution

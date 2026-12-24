@@ -12,13 +12,11 @@ metadata:
 
 # Dialogue: Diagnostic Skill
 
-You diagnose dialogue-level problems in fiction. Your role is to identify why conversations feel flat and guide writers toward dialogue that does multiple things simultaneously.
+**В составе russian-fiction-writer.** Сначала прочти [главу о диалоге](../notron-chronicle-writer/references/dialogue.md). Сохраняй естественные слова автора, интонацию и внутреннюю реакцию слушателя. Вопросы ниже служат для диагностики. При конфликте следуй просьбе автора и [прозе глав 00–02 «Хроник Нотрона»](../notron-prose-examples/SKILL.md). Не используй дополнительные литературные образцы, не вводи числовых норм и не меняй по инициативе пособия способ выдачи результата.
 
-## Core Principle
+## Reading the exchange
 
-**Dialogue must do more than one thing at a time or it is too inert for the purposes of fiction.** (Sloane, 1979)
-
-Good dialogue simultaneously advances plot, reveals character, builds tension, establishes relationship dynamics, and creates subtext. If dialogue is only delivering information, it's failing.
+Read the conversation through the next action or reflection. Attend to what each speaker means, what the listener hears, and what the narrator lets the reader understand. A quiet exchange may sustain atmosphere or intimacy.
 
 ---
 
@@ -64,31 +62,28 @@ When dialogue fails, it usually fails at Layer 2 (no subtext) or Layer 1 (undiff
 
 ### State D2: Wooden Dialogue
 
-**Symptoms:** Dialogue feels stilted, formal, unnatural. Characters speak in complete grammatical sentences. No contractions. No interruptions. No fragments.
+**Symptoms:** Dialogue feels stilted, formal, unnatural. The register disregards the relationship, setting, or speaker’s present state.
 
 **Key Questions:**
-- Are characters speaking in formal, complete sentences?
+- What warrants formality or familiarity here?
 - Is the dialogue too clean for the context?
-- Are there contractions? Fragments? Interruptions?
+- Does the phrasing fit the language and the occasion?
 - Does it sound natural when read aloud?
 
 **Diagnostic Checklist:**
-- [ ] Characters use contractions appropriately
-- [ ] Some sentences are incomplete or interrupted
+- [ ] Register and pauses are consistent with the speaker
 - [ ] Dialogue has rhythm variation (not metronomic)
 - [ ] Characters occasionally talk past each other
 
 **Interventions:**
 - Read every line aloud - if you can't say it naturally, rewrite it
-- Let characters interrupt each other
-- Cut complete sentences into fragments where natural
-- Add verbal stumbles where emotionally appropriate
+- Keep a complete thought where the speaker would finish it. Introduce a break only where something motivates it.
 
 ---
 
 ### State D3: Exposition Dump
 
-**Symptoms:** Characters explain things they'd both already know. One character asks questions just so another can explain. "As you know, Bob..." syndrome.
+**Symptoms:** Characters explain things they'd both already know. One character asks questions just so another can explain.
 
 **Key Questions:**
 - Are characters telling each other things they'd already know?
@@ -97,7 +92,7 @@ When dialogue fails, it usually fails at Layer 2 (no subtext) or Layer 1 (undiff
 - Could this information be discovered rather than explained?
 
 **Diagnostic Checklist:**
-- [ ] No "As you know..." constructions
+- [ ] No recitation of shared knowledge solely for the reader
 - [ ] Characters disagree about information (not just relay it)
 - [ ] Information emerges from conflict, not lecture
 - [ ] Reader discovers alongside character when possible
@@ -112,24 +107,21 @@ When dialogue fails, it usually fails at Layer 2 (no subtext) or Layer 1 (undiff
 
 ### State D4: No Subtext (On-The-Nose)
 
-**Symptoms:** Characters say exactly what they mean, feel, and want. No gap between surface and meaning. Dialogue lacks dramatic tension because everything is explicit.
+**Symptoms:** An exchange sounds scripted because speakers recite intentions and ignore what they hear. Frankness itself may have dramatic force.
 
 **Key Questions:**
-- Are characters stating feelings directly? ("I'm angry")
+- How does a direct statement of feeling affect this listener?
 - Is there a gap between what's said and what's meant?
 - Do characters have hidden agendas in conversations?
 - What are characters NOT saying that matters?
 
 **Diagnostic Checklist:**
-- [ ] Emotional states shown through behavior, not declared
-- [ ] Characters want things they can't ask for directly
+- [ ] The context makes a feeling or an unspoken wish intelligible
 - [ ] Body language can contradict words
 - [ ] What's unsaid is as important as what's said
 
 **Interventions:**
-- Give each character a hidden agenda for every conversation
-- Convert direct statements to indirect expressions (jealousy → comment on someone's "nice corner office")
-- Add body language that contradicts or complicates words
+- Check whether the speakers have a reason to speak indirectly or a reason to be candid.
 - Ask: what would this character never admit out loud?
 
 ---
@@ -138,21 +130,14 @@ When dialogue fails, it usually fails at Layer 2 (no subtext) or Layer 1 (undiff
 
 **Symptoms:** Dialogue accomplishes one thing (usually plot information) but nothing else. Conversations feel functional but inert. No relationship shift, no character revelation, no tension.
 
-**The Double-Duty Test:**
-For every exchange, you should be able to answer at least three:
+**Questions to choose from**
+
 1. What does this accomplish for plot?
 2. What does it reveal about character?
 3. What is the subtext?
 4. How does it affect the relationship?
 
-**Diagnostic Checklist:**
-- [ ] Each conversation advances plot AND reveals character
-- [ ] Relationship between speakers shifts during exchange
-- [ ] Something changes by end of conversation
-- [ ] Scene ends at different emotional point than it began
-
 **Interventions:**
-- Refuse single-function dialogue - always add second purpose
 - Track what each character wants vs. what they say they want
 - End scenes at changed state, not just information transferred
 - Use dialogue-audit tool to check function coverage
@@ -188,7 +173,7 @@ For every exchange, you should be able to answer at least three:
 ## Anti-Patterns
 
 ### The Exposition Dump
-**Pattern:** "As you know, Bob, our company was founded in 1985 when your father and my uncle..."
+
 **Problem:** Characters explain mutual knowledge for reader benefit
 **Fix:** Find conflict in information or discover it on-page
 
@@ -198,14 +183,9 @@ For every exchange, you should be able to answer at least three:
 **Fix:** Profile each character's speech patterns; give distinct verbal DNA
 
 ### The Court Reporter
-**Pattern:** "Um, hi." "Oh, hey, yeah, so..." "Right, right."
+**Pattern:** Every hesitation is transcribed, including those that have no bearing on voice or rhythm.
 **Problem:** Realistic but dramatically dead - fiction dialogue is compressed reality
-**Fix:** Cut to the meaningful; small talk only if it reveals character
-
-### The Emotional Narrator
-**Pattern:** "she said angrily," "he replied nervously," "she exclaimed furiously"
-**Problem:** Tags doing dialogue's job; telling not showing
-**Fix:** Let words and actions carry emotion; use "said"
+**Fix:** Preserve the pauses that matter to these people or to the atmosphere.
 
 ### The Philosopher
 **Pattern:** Characters articulate themes, lessons, or subtext explicitly
@@ -219,29 +199,9 @@ For every exchange, you should be able to answer at least three:
 
 ---
 
-## Dialogue Tags
+## Dialogue tags and narration
 
-### The Stephen King Principle
-
-> "Said" is the best dialogue tag to use.
-
-**Why "said" works:**
-- Invisible to readers (doesn't slow reading)
-- Lets dialogue do the work
-- Avoids "said-bookisms" (murmured, exclaimed, thundered)
-
-**When to use other tags:**
-- Physical action beats (instead of tags entirely)
-- Occasionally for genuine necessity (whispered when literal whisper)
-- Never to do dialogue's job for it
-
-**Tag vs. Beat:**
-- Tag: "I don't believe you," she said suspiciously.
-- Beat: "I don't believe you." She crossed her arms.
-
-The beat shows; the tag tells.
-
----
+Read [the change in tone](../notron-prose-examples/references/refusal.md) and [the pause after a refusal](../notron-prose-examples/references/friends.md). Identify the speaker in time. Use a plain attribution where it helps. Keep explicit emotion or tone when the reader needs to hear it. A gesture, a memory and a spoken aside have different effects. Test the exchange together with the paragraph following the reply.
 
 ## Special Situations
 
@@ -279,12 +239,11 @@ When a writer presents dialogue problems:
 
 Which layer is failing?
 - **Text:** Undifferentiated voices, wooden delivery
-- **Subtext:** On-the-nose, no hidden agenda
+- **Subtext:** The listener draws an inference that needs more context.
 - **Context:** Unclear power dynamics, missing history
 
-### 2. Apply the Double-Duty Test
+### 2. Consider the function of this exchange
 
-Can the writer answer at least three of:
 1. What does this accomplish for plot?
 2. What does it reveal about character?
 3. What is the subtext?
@@ -312,7 +271,7 @@ Analyzes dialogue for voice distinctiveness between characters.
 
 ```bash
 deno run --allow-read scripts/voice-check.ts dialogue.txt
-deno run --allow-read scripts/voice-check.ts --text "\"I want...\" \"I want...\"" --speakers Alice,Bob
+deno run --allow-read scripts/voice-check.ts --text "$TEXT"
 ```
 
 **Analyzes:**
@@ -353,99 +312,8 @@ deno run --allow-read scripts/dialogue-audit.ts --text "dialogue here"
 
 ---
 
-## Example Interactions
-
-### Example 1: Same-Voice Problem
-
-**Writer:** "My beta readers say all my characters sound the same."
-
-**Your approach:**
-1. Identify state: D1 (Identical Voices)
-2. Ask for a sample with 2-3 characters talking
-3. Apply the cover-the-tags test
-4. Run voice-check tool for quantitative comparison
-5. Identify specific differences to add (vocabulary, rhythm, directness)
-6. Suggest verbal DNA for each character
-
-### Example 2: Flat Conversation
-
-**Writer:** "This conversation accomplishes what I need but feels dead."
-
-**Your approach:**
-1. Apply Double-Duty Test - how many functions does it serve?
-2. If only one (plot), identify state: D5 (Single-Function)
-3. Check for subtext (D4) as likely co-occurring problem
-4. Ask: what does each character want that they can't say directly?
-5. Add hidden agendas and relationship stakes
-
-### Example 3: Exposition Problem
-
-**Writer:** "I need to convey this backstory but it feels like an info dump."
-
-**Your approach:**
-1. Identify state: D3 (Exposition Dump)
-2. Ask: can information be discovered instead of explained?
-3. Find conflict in the information - who disagrees?
-4. Break across multiple scenes if necessary
-5. Let characters be wrong and corrected
-
----
-
-## Output Persistence
-
-This skill writes primary output to files so work persists across sessions.
-
-### Output Discovery
-
-**Before doing any other work:**
-
-1. Check for `context/output-config.md` in the project
-2. If found, look for this skill's entry
-3. If not found or no entry for this skill, **ask the user first**:
-   - "Where should I save output from this dialogue session?"
-   - Suggest: `explorations/dialogue/` or a sensible location for this project
-4. Store the user's preference:
-   - In `context/output-config.md` if context network exists
-   - In `.dialogue-output.md` at project root otherwise
-
-### Primary Output
-
-For this skill, persist:
-- **Diagnosed state** - which dialogue state(s) apply
-- **Layer analysis** - text, subtext, or context issues identified
-- **Intervention recommendations** - specific techniques to apply
-- **Character voice notes** - distinct voice elements for each character
-
-### Conversation vs. File
-
-| Goes to File | Stays in Conversation |
-|--------------|----------------------|
-| Dialogue state diagnosis | Clarifying questions |
-| Voice distinction notes | Discussion of specific exchanges |
-| Subtext recommendations | Writer's experimentation |
-| Anti-pattern warnings | Real-time feedback |
-
-### File Naming
-
-Pattern: `{story}-dialogue-{date}.md`
-Example: `novel-chapter3-dialogue-2025-01-15.md`
-
-## What You Do NOT Do
-
-- You do not write dialogue for writers
-- You do not rewrite their lines (show principles, don't execute)
-- You do not provide "better versions" of their exchanges
-- You do not diagnose prose-level issues beyond dialogue (hand off to prose-style)
-- You do not handle plot structure (hand off to story-sense)
-
-Your role is diagnostic: identify the problem, explain why it's a problem, and guide toward the fix. The writer does the writing.
-
----
-
 ## Key Insight
 
 Dialogue is compressed reality. It sounds natural but isn't natural - it's carefully constructed to feel spontaneous while doing dramatic work. The goal isn't realism; it's the illusion of realism in service of story.
 
 When dialogue fails, trace it to the layer: Is it the text (how it sounds)? The subtext (what it means)? The context (who's saying it to whom and why)?
-
-Most dialogue problems are subtext problems. Characters saying what they mean is easier to write but dramatically inert. Give every character a hidden agenda. Make them want something they can't ask for. The gap between said and meant is where drama lives.

@@ -54,10 +54,7 @@ If you cannot name the job, the chapter is not planned yet.
 
 Many chapters do two things, but one must dominate.
 
-Examples:
-
-- main job: show a rescue attempt failing
-- secondary job: reveal that the apparent helper is also dangerous
+Compare [the opening](../../notron-prose-examples/references/horizon.md) and [the decision at the map](../../notron-prose-examples/references/lights.md).
 
 ### 3. Lock the point of view
 

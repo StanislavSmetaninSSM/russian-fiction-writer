@@ -7,9 +7,9 @@
  * "knows what story it's in" (cliché) or operates on its own logic (orthogonal).
  *
  * Usage:
- *   deno run orthogonality-check.ts "FBI agents investigating UFO sighting"
+ *   deno run orthogonality-check.ts "$ELEMENT"
  *   deno run orthogonality-check.ts --interactive
- *   deno run orthogonality-check.ts --json "mentor character"
+ *   deno run orthogonality-check.ts --json "$ELEMENT"
  */
 
 interface OrthogonalityCheck {
@@ -95,15 +95,6 @@ function formatQuestionnaire(check: OrthogonalityCheck): string {
   lines.push(`1. **Change Knowledge**: What if "${check.element}" doesn't know about the central plot?`);
   lines.push(`2. **Change Goal**: What if "${check.element}" wants something unrelated that creates conflict?`);
   lines.push(`3. **Change Role**: What if "${check.element}" has their own story that intersects accidentally?\n`);
-
-  lines.push("## Example Transformation\n");
-  lines.push("FBI agents investigating UFO (cliché):");
-  lines.push("- Know about aliens, part of cover-up → antagonist because hiding truth");
-  lines.push("");
-  lines.push("FBI agents investigating UFO (orthogonal):");
-  lines.push("- Don't know about aliens, working a missing persons case");
-  lines.push("- Antagonist because protagonist seems connected to their case");
-  lines.push("- They think they're in a crime drama, not a UFO story\n");
 
   return lines.join("\n");
 }

@@ -44,7 +44,7 @@ State the first on-page change in concrete terms:
 - who joins them and why
 - what incident diverts or expands the original task
 
-Do not replace this with a thematic sentence such as "the protagonist enters a hidden order." Show the assignment, team formation, encounter, or mistake that opens the plot.
+Show the incident that opens the plot.
 
 ## 3. Build Causal Bridges
 
@@ -67,7 +67,7 @@ At each turn, ask:
 - What was already true before the decision?
 - What did this decision newly cause?
 
-Avoid summary jumps such as "attention increased, so the antagonist selected a victim" unless the outline explains what pressure the attention created, what the antagonist wanted, why that victim served the goal, and who executed the choice.
+Explain the pressures, motives, available choices and responsibility for the next decision.
 
 Events placed in chronological order are not automatically causal. If removing one event would not change the next decision, the bridge is missing or the event is not part of the main spine.
 

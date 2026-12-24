@@ -66,7 +66,7 @@ When they first appear, anchor at least one of these immediately:
 - what role they hold in this setting
 - why the viewpoint is looking at them now
 
-If the prose says "X was there" without explaining why this presence makes sense in the current beat, the entrance is under-anchored.
+Check how the reader learns why this person is here.
 
 ## Villain First Appearance
 
@@ -82,7 +82,7 @@ A villain's first strong appearance should usually carry some combination of:
 
 Do not write:
 
-- "she was dangerous" with no evidence
+- a judgment about a character unsupported by the scene
 - pure backstory instead of present-tense presence
 - emotion before identification
 
@@ -92,7 +92,7 @@ Do not write:
 - a major character appears before the scene explains why they are present
 - a name appears before the role is clear
 - a character enters through dialogue only and remains faceless
-- the first impression is generic: "angry," "beautiful," "nervous"
+- the first impression relies on generic labels
 - the prose gives role but no image, or image but no role
 
 ## Repair Tactics
